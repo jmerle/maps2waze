@@ -2,6 +2,8 @@
 
 Maps2Waze is a small progressive web app that opens places from Google Maps in Waze. Share a place from the Google Maps app on Android, choose Maps2Waze, and tap **Search in Waze** to look it up by name and address, or **Start navigation** to navigate straight to it. Prefer **Start navigation** for pins in remote places, where the search can pick the wrong spot.
 
+![Sharing a place from Google Maps to Maps2Waze, which expands the link and offers to search for the place in Waze or start navigating to it](docs/flow.svg)
+
 ## Usage
 
 Open the deployed site in Chrome on Android and choose **Install app** from the menu. Maps2Waze then appears in the Android share sheet. The site must be served over HTTPS.
