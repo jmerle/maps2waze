@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maps2Waze</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon-192.png" />
+    <style>
+      body {
+        display: grid;
+        grid-template-rows: 1fr 1fr;
+        height: 100dvh;
+        margin: 0;
+      }
+
+      a {
+        display: grid;
+        place-items: center;
+        background: #1769e0;
+        color: #ffffff;
+        font: bold 2rem system-ui;
+        text-decoration: none;
+      }
+
+      a + a {
+        background: #0f3f8c;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="{{searchUrl}}">Search in Waze</a>
+    <a href="{{navigationUrl}}">Start navigation</a>
+  </body>
+</html>
